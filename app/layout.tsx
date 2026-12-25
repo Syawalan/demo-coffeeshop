@@ -3,9 +3,8 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Kopi Senja — A good coffee, a better moment.',
-  description: 'Specialty coffee, thoughtful drinks, and slow moments in Bangkinang, Riau.',
-  generator: 'v0.app',
+  title: 'Kopi Senja | Ngopi pelan di Bangkinang',
+  description: 'Konsep website coffee shop di Bangkinang, Riau: menu, harga, lokasi, dan pemesanan WhatsApp.',
   icons: {
     icon: [
       {
@@ -26,11 +25,8 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  colorScheme: 'light dark',
-  themeColor: [
-    { media: '(prefers-color-scheme: light)', color: 'white' },
-    { media: '(prefers-color-scheme: dark)', color: 'black' },
-  ],
+  colorScheme: 'light',
+  themeColor: '#f5efe5',
 }
 
 export default function RootLayout({
@@ -39,8 +35,11 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en">
-      <body className="antialiased">
+    <html lang="id">
+      <head>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Fira+Sans+Extra+Condensed:wght@800&display=swap" />
+      </head>
+      <body>
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
