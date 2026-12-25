@@ -12,7 +12,7 @@ const img = (id: string, w = 800) => `https://images.unsplash.com/photo-${id}?au
 const products = [
   ['Kopi', 'Senja Latte', 'Espresso, susu, dan karamel khas kami.', '28.000', '1570968915860-54d5c301fa9f'],
   ['Kopi', 'Kopi Aren', 'Espresso ganda, susu segar, gula aren.', '25.000', '1572442388796-11668a67e53d'],
-  ['Kopi', 'Sea Salt Mocha', 'Cokelat, espresso, dan sentuhan garam laut.', '30.000', '1578374173705-6e5f4a6f6f3a'],
+  ['Kopi', 'Sea Salt Mocha', 'Cokelat, espresso, dan sentuhan garam laut.', '30.000', '1509042239860-f550ce710b93'],
   ['Non-Kopi', 'Cokelat Senja', 'Cokelat pekat dengan susu hangat.', '27.000', '1512568400610-62da28bc8a13'],
   ['Pastry', 'Butter Croissant', 'Renyah, gurih mentega, dipanggang tiap pagi.', '22.000', '1555507036-ab1f4038808a'],
 ]
