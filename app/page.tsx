@@ -3,7 +3,7 @@
 import { useState } from 'react'
 
 // GANTI DI SINI. Nomor format 628xxx; jika kosong, WhatsApp meminta pilih kontak.
-const WA_NUMBER = ''
+const WA_NUMBER = '6281374136465'
 const INSTAGRAM = 'https://www.instagram.com/'
 const MAPS = 'https://www.google.com/maps/search/?api=1&query=Bangkinang+Kota+Kampar'
 const wa = (text: string) => `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`
